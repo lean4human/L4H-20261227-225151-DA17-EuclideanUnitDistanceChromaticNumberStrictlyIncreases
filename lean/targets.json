@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "2d0941226fcb41c57b9b1e867a82dbd35eea17f6aca493ef0b73e5ebc49f038d",
-      "source": {
-        "revision": "9912463ed33b5a3978b07f6569a3aac01d8247c2",
-        "path": "README.md",
-        "sha256": "c4f29943b264e554179081c561f999f87e6ff7bb1a7479288e2715a3d8f854ab",
-        "authors": [
-          "Gumby"
-        ],
-        "locator": "MathOverflow question 483734, first revision, sole paragraph, final question and explicit inequality",
-        "prior_credit": "Gumby asked this question on MathOverflow in December 2024. The original post distinguishes strict growth from weak monotonicity."
-      },
       "reading": {
         "en": {
           "statement": "For every positive integer $n$, is $\\chi(G_n)<\\chi(G_{n+1})$?",
@@ -35,7 +23,43 @@
           "title": "欧氏空间单位距离图的色数是否随维数严格递增？",
           "value": "原问逐一比较相邻维数的色数。只知道长期增长速度，仍可能无法排除相邻两项相等的情形。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The first comparison is the line with the plane. Including dimension zero would only add the one-point space compared with the line.",
+        "correspondence": {
+          "conclusion": "The comparison concerns each pair of consecutive dimensions. Long term growth estimates alone can leave room for equal neighboring values.",
+          "correspondence": "The standard Euclidean metric is used in both dimensions. Symmetrizing the unit distance relation and excluding loops leave it unchanged. The extended natural chromatic number compares the minimum palette sizes directly, without a conversion of infinity to zero.",
+          "definitions": "The vertices of $G_n$ are all points of Euclidean space $\\mathbb R^n$. Two points are adjacent exactly when their distance is one. The chromatic number $\\chi(G_n)$ is the least number of colors in a vertex coloring giving adjacent points different colors. There is no measurability requirement.",
+          "hypotheses": "Positive integer dimensions and the entire Euclidean space in each dimension.",
+          "reviewer": "site-review-DNzOij7Uxwe7V-i3VXZWuWeLt-_cxr1ogYvW4vxkGLA",
+          "scope": "The first comparison is the line with the plane. Including dimension zero would only add the one-point space compared with the line.",
+          "source_statement": "For every positive integer $n$, is $\\chi(G_n)<\\chi(G_{n+1})$?"
+        },
+        "dependencies": "Real Euclidean space, the metric distance, simple graphs and their ordinary vertex chromatic numbers.",
+        "domains": "Positive integer dimensions and the entire Euclidean space in each dimension.",
+        "evidence": {
+          "audit_sha256": "ccb397870879f06265db359814a7c4907f4aba4402ff7299519715b33f1503bf",
+          "owner_pull_request": 1,
+          "proposal_sha256": "499357c3bc469b107ac237804ed8927849b92d9dad660551ee316ddb174ea699"
+        },
+        "nonvacuity": "The line contains two points at distance one, and every positive dimension gives a comparison.",
+        "preparer": "site-publication-9912463ed33b5a3978b07f6569a3aac01d8247c2",
+        "reviewer": "site-review-DNzOij7Uxwe7V-i3VXZWuWeLt-_cxr1ogYvW4vxkGLA",
+        "source_sha256": "c4f29943b264e554179081c561f999f87e6ff7bb1a7479288e2715a3d8f854ab",
+        "target_digest": "2d0941226fcb41c57b9b1e867a82dbd35eea17f6aca493ef0b73e5ebc49f038d"
+      },
+      "source": {
+        "authors": [
+          "Gumby"
+        ],
+        "locator": "MathOverflow question 483734, first revision, sole paragraph, final question and explicit inequality",
+        "path": "README.md",
+        "prior_credit": "Gumby asked this question on MathOverflow in December 2024. The original post distinguishes strict growth from weak monotonicity.",
+        "revision": "9912463ed33b5a3978b07f6569a3aac01d8247c2",
+        "sha256": "c4f29943b264e554179081c561f999f87e6ff7bb1a7479288e2715a3d8f854ab"
+      },
+      "state": "ready",
+      "target_digest": "2d0941226fcb41c57b9b1e867a82dbd35eea17f6aca493ef0b73e5ebc49f038d"
     }
   }
 }

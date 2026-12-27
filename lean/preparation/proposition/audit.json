@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first comparison goes from the line to the plane. The line has a two-coloring by the parity of the integer part and the plane contains a unit equilateral triangle.",
+      "clause": "space",
+      "conclusion": "The vertex type is the real Euclidean space indexed by the finite set of size equal to the dimension.",
+      "definitions": "The vertex type is the real Euclidean space indexed by the finite set of size equal to the dimension.",
+      "dependencies": "Appending a zero to both vertices preserves the sum of the squares of coordinate differences. This yields weak monotonicity by pullback of colorings and does not prove strictness.",
+      "hypotheses": "The vertices range over the whole real Euclidean space with its usual distance, and the comparison is between its distance-one graphs.",
+      "nonvacuity": "The unit-distance relation contains edges in every dimension under review, and a periodic coloring of sufficiently small cubes gives finitely many colors in each fixed dimension.",
+      "quantifiers": "All positive natural dimensions are included, and the second graph has dimension one higher.",
+      "scope_and_credit": "The strict question comes from the first revision of the cited MathOverflow post. The formal growth-rate topic concerns a different asymptotic target.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first comparison goes from the line to the plane. The line has a two-coloring by the parity of the integer part and the plane contains a unit equilateral triangle.",
+      "clause": "edge",
+      "conclusion": "The units are determined by the Euclidean metric. Distinct points at distance one are adjacent and the normalization already rules out loops.",
+      "definitions": "The units are determined by the Euclidean metric. Distinct points at distance one are adjacent and the normalization already rules out loops.",
+      "dependencies": "Appending a zero to both vertices preserves the sum of the squares of coordinate differences. This yields weak monotonicity by pullback of colorings and does not prove strictness.",
+      "hypotheses": "The vertices range over the whole real Euclidean space with its usual distance, and the comparison is between its distance-one graphs.",
+      "nonvacuity": "The unit-distance relation contains edges in every dimension under review, and a periodic coloring of sufficiently small cubes gives finitely many colors in each fixed dimension.",
+      "quantifiers": "All positive natural dimensions are included, and the second graph has dimension one higher.",
+      "scope_and_credit": "The strict question comes from the first revision of the cited MathOverflow post. The formal growth-rate topic concerns a different asymptotic target.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first comparison goes from the line to the plane. The line has a two-coloring by the parity of the integer part and the plane contains a unit equilateral triangle.",
+      "clause": "every",
+      "conclusion": "The quantifier covers every natural dimension from one onward and compares with the successor dimension.",
+      "definitions": "The quantifier covers every natural dimension from one onward and compares with the successor dimension.",
+      "dependencies": "Appending a zero to both vertices preserves the sum of the squares of coordinate differences. This yields weak monotonicity by pullback of colorings and does not prove strictness.",
+      "hypotheses": "The vertices range over the whole real Euclidean space with its usual distance, and the comparison is between its distance-one graphs.",
+      "nonvacuity": "The unit-distance relation contains edges in every dimension under review, and a periodic coloring of sufficiently small cubes gives finitely many colors in each fixed dimension.",
+      "quantifiers": "All positive natural dimensions are included, and the second graph has dimension one higher.",
+      "scope_and_credit": "The strict question comes from the first revision of the cited MathOverflow post. The formal growth-rate topic concerns a different asymptotic target.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first comparison goes from the line to the plane. The line has a two-coloring by the parity of the integer part and the plane contains a unit equilateral triangle.",
+      "clause": "strict",
+      "conclusion": "The target requires a strict increase of the least number of colors for every consecutive dimension.",
+      "definitions": "The target requires a strict increase of the least number of colors for every consecutive dimension.",
+      "dependencies": "Appending a zero to both vertices preserves the sum of the squares of coordinate differences. This yields weak monotonicity by pullback of colorings and does not prove strictness.",
+      "hypotheses": "The vertices range over the whole real Euclidean space with its usual distance, and the comparison is between its distance-one graphs.",
+      "nonvacuity": "The unit-distance relation contains edges in every dimension under review, and a periodic coloring of sufficiently small cubes gives finitely many colors in each fixed dimension.",
+      "quantifiers": "All positive natural dimensions are included, and the second graph has dimension one higher.",
+      "scope_and_credit": "The strict question comes from the first revision of the cited MathOverflow post. The formal growth-rate topic concerns a different asymptotic target.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "499357c3bc469b107ac237804ed8927849b92d9dad660551ee316ddb174ea699",
+  "repository": "lean4human/L4H-20261227-225151-DA17-EuclideanUnitDistanceChromaticNumberStrictlyIncreases",
+  "reviewer_operation": "site-review-DNzOij7Uxwe7V-i3VXZWuWeLt-_cxr1ogYvW4vxkGLA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed statement uses real Euclidean spaces, distance-one adjacency, vertex chromatic numbers and a strict comparison at every pair of consecutive positive dimensions. The Lean target supplies each of those components with the Euclidean metric.",
+  "source_digest": "c4f29943b264e554179081c561f999f87e6ff7bb1a7479288e2715a3d8f854ab",
+  "target_id": "proposition"
+}
