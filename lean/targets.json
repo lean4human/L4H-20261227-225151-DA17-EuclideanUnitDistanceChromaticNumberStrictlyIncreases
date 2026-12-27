@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-225151-DA17-EuclideanUnitDistanceChromaticNumberStrictlyIncreases",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2d0941226fcb41c57b9b1e867a82dbd35eea17f6aca493ef0b73e5ebc49f038d",
+      "source": {
+        "revision": "9912463ed33b5a3978b07f6569a3aac01d8247c2",
+        "path": "README.md",
+        "sha256": "c4f29943b264e554179081c561f999f87e6ff7bb1a7479288e2715a3d8f854ab",
+        "authors": [
+          "Gumby"
+        ],
+        "locator": "MathOverflow question 483734, first revision, sole paragraph, final question and explicit inequality",
+        "prior_credit": "Gumby asked this question on MathOverflow in December 2024. The original post distinguishes strict growth from weak monotonicity."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $n$, is $\\chi(G_n)<\\chi(G_{n+1})$?",
+          "title": "Does the unit distance chromatic number increase strictly with dimension?",
+          "value": "The comparison concerns each pair of consecutive dimensions. Long term growth estimates alone can leave room for equal neighboring values."
+        },
+        "zh": {
+          "statement": "是否对每个正整数 $n$ 都有 $\\chi(G_n)<\\chi(G_{n+1})$？",
+          "title": "欧氏空间单位距离图的色数是否随维数严格递增？",
+          "value": "原问逐一比较相邻维数的色数。只知道长期增长速度，仍可能无法排除相邻两项相等的情形。"
+        }
+      }
+    }
+  }
 }
